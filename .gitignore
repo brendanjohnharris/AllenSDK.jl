@@ -7,6 +7,8 @@
 *.mat
 *.parquet
 .CondaPkg/
+.claude/
+.gitnexus/
 .vscode
 /docs/Manifest.toml
 /docs/build/

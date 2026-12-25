@@ -10,7 +10,7 @@ This small package creates a basic interface to the AllenSDK python package usin
 using AllenSDK
 using PythonCall
 ecephyscache = pyimport("allensdk.brain_observatory.ecephys.ecephys_project_cache")
-cache = ecephyscache.EcephysProjectCache # This can be used to access neuropixels data
+cache = ecephyscache.EcephysProjectCache.from_warehouse(manifest = "ecephys_cache/manifest.json") # This can be used to access neuropixels data
 units = cache.get_units() # E.g. get a python dataframe of neuropixels units
 ```
 
